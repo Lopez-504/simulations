@@ -44,7 +44,7 @@ export const simulations = [
         ['Lambda_max', '600 nm'],
         ['Elevation angle', '[2:90:4]'],
         ['Azimuth angle', '[2:354:8]'],
-        ['Direct fiel of vision', '5 m'],
+        ['Direct field of vision', '5 m'],
       ],
       autumn: [
         ["Relative Humidity", "20%"],
@@ -63,7 +63,7 @@ export const simulations = [
         ['Lambda_max', '600 nm'],
         ['Elevation angle', '[2:90:4]'],
         ['Azimuth angle', '[2:354:8]'],
-        ['Direct fiel of vision', '5 m'],
+        ['Direct field of vision', '5 m'],
       ],
       winter: [
         ["Relative Humidity", "30%"],
@@ -82,7 +82,7 @@ export const simulations = [
         ['Lambda_max', '600 nm'],
         ['Elevation angle', '[2:90:4]'],
         ['Azimuth angle', '[2:354:8]'],
-        ['Direct fiel of vision', '5 m'],
+        ['Direct field of vision', '5 m'],
       ],
       spring: [
         ["Relative Humidity", "25%"],
@@ -101,7 +101,7 @@ export const simulations = [
         ['Lambda_max', '600 nm'],
         ['Elevation angle', '[2:90:4]'],
         ['Azimuth angle', '[2:354:8]'],
-        ['Direct fiel of vision', '5 m'],
+        ['Direct field of vision', '5 m'],
       ],
     },
     plots: [
@@ -167,19 +167,19 @@ export const simulations = [
     seasonalContributionPlots: {
       summer: {
         src: summer_contribution,
-        caption: "Summer contribution plots",
+        caption: "Summer contribution plots. NOTE: iradiance units are W/m^2/nm",
       },
       autumn: {
         src: autumn_contribution,
-        caption: "Autumn contribution plots",
+        caption: "Autumn contribution plots. NOTE: iradiance units are W/m^2/nm",
       },
       winter: {
         src: winter_contribution,
-        caption: "Winter contribution plots",
+        caption: "Winter contribution plots. NOTE: iradiance units are W/m^2/nm",
       },
       spring: {
         src: spring_contribution,
-        caption: "Spring contribution plots",
+        caption: "Spring contribution plots. NOTE: iradiance units are W/m^2/nm",
       },
     },
     
@@ -213,7 +213,7 @@ export const simulations = [
         ['Lambda_max', '600 nm'],
         ['Elevation angle', '[2:90:4]'],
         ['Azimuth angle', '[2:354:8]'],
-        ['Direct fiel of vision', '5 m'],
+        ['Direct field of vision', '5 m'],
     ],
     plots: [
       {
@@ -256,7 +256,7 @@ export const simulations = [
         ['Lambda_max', '600 nm'],
         ['Elevation angle', '[2:90:4]'],
         ['Azimuth angle', '[2:354:8]'],
-        ['Direct fiel of vision', '5 m'],
+        ['Direct field of vision', '5 m'],
     ],
     plots: [
       {

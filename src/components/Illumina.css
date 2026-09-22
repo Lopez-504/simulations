@@ -1,14 +1,25 @@
 .simulation-results-section {
   width: 100%;
   padding: 1.4rem 2.21rem;
-  background:
+  /*background:
     radial-gradient(circle at top right, rgba(255, 253, 202, 0.837), transparent 10rem),
     linear-gradient(180deg, #ffffff 0%, #ffffff 100%);
+  */
   /*background-image: url('../../public/space.jpg');
   background-size: cover;
   background-repeat: no-repeat;*/
+  background-color:rgb(230, 231, 230);
+/*background-image:
+radial-gradient(rgb(0, 21, 255), rgba(255,255,255,.2) 2px, transparent 40px),
+radial-gradient(white, rgba(255, 255, 255, 0.23) 1px, transparent 30px),
+radial-gradient(rgba(255, 225, 0, 0.789), rgba(232, 244, 10, 0.332) 2px, transparent 60px),
+radial-gradient(rgba(243, 41, 159, 0.936), rgba(255, 0, 195, 0.194) 2px, transparent 60px);
+background-size: 550px 550px, 350px 350px, 250px 250px, 150px 150px;
+background-position: 0 0, 40px 60px, 130px 270px, 70px 100px;*/
   color: #172033;
 }
+
+/* More css textured backgrounds here: https://projects.verou.me/css3patterns/*/
 
 .simulation-hero {
   max-width: 1024px;
@@ -97,12 +108,12 @@
 .result-card,
 .plot-card {
   border-radius: 24px;
-  background: #ffffff;
+  background: #e4e4e6;
   box-shadow: 0 16px 38px rgba(30, 55, 90, 0.08);
   border: 1px solid rgba(120, 150, 190, 0.16);
-  height: 100%;              /* 👈 forces equal height */
+  height: 100%;             
   display: flex;
-  flex-direction: column;    /* 👈 so content can be controlled inside */
+  flex-direction: column;    /* so content can be controlled inside */
   padding: 0.1rem;
 }
 
@@ -117,14 +128,15 @@
 }
 
 .result-card p {
-  color: #526070;
+  color: #262626;
   line-height: 1.65;
+  font-size: 1.1rem;
 }
 
 .result-card2 {
   padding: 1rem;
   padding-bottom: 0rem;
-  margin-top: 0rem;
+  margin-top: 0.5rem;
 }
 
 .parameter-list {
@@ -363,6 +375,7 @@
   cursor: zoom-in;
   overflow: hidden;
   justify-content: center;
+  margin-top: 12px;
 }
 
 .plot-image-wrapper {
@@ -413,10 +426,11 @@
 .season-select {
   border: 1px solid #d6e0ec;
   border-radius: 14px;
-  padding: 0.45rem 0.8rem;
+  padding: 0.55rem 1.5rem;
   background: #ffffff;
   color: #172033;
   font-weight: 700;
+  font-size: 0.85rem;
   cursor: pointer;
 }
 

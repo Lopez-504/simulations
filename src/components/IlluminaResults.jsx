@@ -1,13 +1,13 @@
 import { useState, useEffect } from "react";
 import "./Illumina.css";
 
-import winterContribution from '/winter_contribution4.png'
 
 import { simulations } from './simulations'
 import { seasons } from "./simulations";
 //import { contributions } from './contributions';        working on it
 
 import pdf from '/Illumina_results.pdf';
+import PlotlyChart from "./PlotlyChart";
 //import html from '/Illumina_results.html';        // still working on it; we need all the images separately
 
 export default function SimulationResults() {
@@ -241,6 +241,9 @@ export default function SimulationResults() {
     </figure>
   </div>
 )}
+
+{/* Plotly test */}
+<PlotlyChart jsonUrl='/simulations/4seasonsDiffuseRadiance.json'/>
 
 {/* Additional notes */}
 

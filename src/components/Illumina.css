@@ -24,17 +24,17 @@ background-position: 0 0, 40px 60px, 130px 270px, 70px 100px;*/
 .simulation-hero {
   max-width: 1024px;
   margin: 0 auto 0.8rem auto;    /* margin is the space between containers  */
-  padding-top: 0.07rem;
+  padding-top: 1rem;
   padding-bottom: 2rem;
-  padding-left: 2rem;
-  padding-right: 2rem;
+  padding-left: 8rem;
+  padding-right: 8rem;
   border-radius: 28px;
   background: rgba(126, 126, 121, 0.78);
   /*backdrop-filter: blur(16px);*/
   box-shadow: 0 24px 70px rgba(30, 55, 90, 0.12);
   background-image: url('/hero2.1.jpg');
   background-size: cover;
-  background-position: 0em -7.9em;
+  background-position: 0em -10.7em;
   text-align: center;
 }
 

@@ -6,7 +6,7 @@ import { simulations } from './simulations'
 import { seasons } from "./simulations";
 //import { contributions } from './contributions';        working on it
 
-import pdf from '/Illumina_results.pdf';
+import pdf from '/Illumina_Experiment_Overview.pdf';
 import PlotlyChart from "./PlotlyChart";
 //import html from '/Illumina_results.html';        // still working on it; we need all the images separately
 

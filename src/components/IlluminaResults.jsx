@@ -259,8 +259,8 @@ export default function SimulationResults() {
             <h3>Additional notes</h3>
             <p>{currentSimulation.extra}</p>
             <p>Simulations made by: Jorge López. <a href="mailto:jorgelopezr8@gmail.com">Email</a></p>
-            <p>Results presentation: <a href={pdf} target="_blank" rel="noopener noreferrer">PDF</a> </p>
-            <p>Illumina documentation: <a href="http://obsand.org/wiki/index.php?n=Prof.IlluminaGuidev22" target="_blank" rel="noopener noreferrer">User's guide</a></p>
+            <p>Results presentation (last updated <strong>Dec 18, 2026</strong>): <a href={pdf} target="_blank" rel="noopener noreferrer">PDF</a> </p>
+            <p>References: <a href="https://lopez-504.github.io/References" target="_blank" rel="noopener noreferrer">Papers</a> | <a href="http://obsand.org/wiki/index.php?n=Prof.IlluminaGuidev22" target="_blank" rel="noopener noreferrer">Illumina documentation</a></p>
           </div>
         </article>
 

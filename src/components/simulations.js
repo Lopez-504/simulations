@@ -8,10 +8,10 @@ import cloudy from '/skyglow-map_workSupCloudy_555.0.png'
 import clear01 from '/summer.png'           //using this one for now
 import domain from '/illumina_domain_no-buffer4.png'          
 
-import autumn_contribution from "/autumn_contribution4.png"
-import summer_contribution from "/summer_contribution4.png"
-import winter_contribution from "/winter_contribution4.png"
-import spring_contribution from "/spring_contribution4.png"
+import autumn_contribution from "/autumn_contribution5.png"
+import summer_contribution from "/summer_contribution5.png"
+import winter_contribution from "/winter_contribution5.png"
+import spring_contribution from "/spring_contribution5.png"
 
 export const seasons = ["summer", "autumn", "winter", "spring"];
 

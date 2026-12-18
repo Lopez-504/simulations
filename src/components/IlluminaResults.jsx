@@ -208,7 +208,8 @@ export default function SimulationResults() {
 {/* Contribution test */}
 
   {currentSimulation.id === "season-exp" && currentContributionPlot && (
-  <div className="result-card2">
+  <>
+    <div className="result-card2">
     <select
         className="season-select"
         value={selectedSeason}
@@ -239,19 +240,26 @@ export default function SimulationResults() {
 
       <figcaption>{currentContributionPlot.caption}</figcaption>
     </figure>
-  </div>
+    </div>
+  
+    {/* Plotly test */}
+    <PlotlyChart jsonUrl='/simulations/4seasonsDiffuseRadiance.json' title='4 seasons interactive charts'/>
+  
+    <PlotlyChart jsonUrl='/simulations/4seasonsCloudDiffuseRadiance.json' title='Cloud Diffuse Radiance'/>
+
+    <PlotlyChart jsonUrl='/simulations/seasonsIndicators_Falchi.json' title='Falchi 2023 indicators*'/>
+  </>
 )}
 
-{/* Plotly test */}
-<PlotlyChart jsonUrl='/simulations/4seasonsDiffuseRadiance.json'/>
+
 
 {/* Additional notes */}
 
           <div className="result-card simulation-extra">
             <h3>Additional notes</h3>
             <p>{currentSimulation.extra}</p>
-            <p>Simulations made by: Jorge López. Email: <a href="mailto:jorgelopezr8@gmail.com">Write to me</a></p>
-            <p>Results presentation: <a href={pdf} target="_blank" rel="noopener noreferrer">PDF</a> | <a href='/Illumina_results.pdf' target="_blank" rel="noopener noreferrer">HTML</a></p>
+            <p>Simulations made by: Jorge López. <a href="mailto:jorgelopezr8@gmail.com">Email</a></p>
+            <p>Results presentation: <a href={pdf} target="_blank" rel="noopener noreferrer">PDF</a> </p>
             <p>Illumina documentation: <a href="http://obsand.org/wiki/index.php?n=Prof.IlluminaGuidev22" target="_blank" rel="noopener noreferrer">User's guide</a></p>
           </div>
         </article>

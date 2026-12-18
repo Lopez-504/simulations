@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import Plot from "react-plotly.js";
 import './plotlyChart.css' 
 
-export default function PlotlyChart({ jsonUrl }) {
+export default function PlotlyChart({ jsonUrl, title }) {
   const [fig, setFig] = useState(null);
 
   useEffect(() => {
@@ -15,7 +15,7 @@ export default function PlotlyChart({ jsonUrl }) {
 
   return (
     <div className="plot">
-    <h2>4 seasons interactive chart</h2>
+    <h2>{title}</h2>
     <Plot
       data={fig.data}
       layout={{

@@ -167,19 +167,19 @@ export const simulations = [
     seasonalContributionPlots: {
       summer: {
         src: summer_contribution,
-        caption: "Summer contribution plots. NOTE: iradiance units are W/m^2/nm",
+        caption: "Summer contribution plots. NOTE: the only nonzero values of direct radiance correspond to 2° elevation angle (bottom two panels).",
       },
       autumn: {
         src: autumn_contribution,
-        caption: "Autumn contribution plots. NOTE: iradiance units are W/m^2/nm",
+        caption: "Autumn contribution plots. NOTE: the only nonzero values of direct radiance correspond to 2° elevation angle (bottom two panels).",
       },
       winter: {
         src: winter_contribution,
-        caption: "Winter contribution plots. NOTE: iradiance units are W/m^2/nm",
+        caption: "Winter contribution plots. NOTE: the only nonzero values of direct radiance correspond to 2° elevation angle (bottom two panels).",
       },
       spring: {
         src: spring_contribution,
-        caption: "Spring contribution plots. NOTE: iradiance units are W/m^2/nm",
+        caption: "Spring contribution plots. NOTE: the only nonzero values of direct radiance correspond to 2° elevation angle (bottom two panels).",
       },
     },
     
